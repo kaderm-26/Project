@@ -1,0 +1,11 @@
+replicaCount: 2
+
+image:
+  repository: my-app
+  tag: "latest"
+  pullPolicy: IfNotPresent
+
+service:
+  type: NodePort
+  port: 80
+  nodePort: 30080
